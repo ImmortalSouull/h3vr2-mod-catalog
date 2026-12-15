@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "mods": [
+    {
+      "id": "cursed",
+      "name": "H3VR2: Cursed",
+      "author": "H3MP2",
+      "version": "1.5.0",
+      "url": "https://github.com/ImmortalSouull/h3vr2-cursed/releases/download/v1.5.0/cursed.qmod",
+      "sha256": "1efd8fb3385cb295381c6471c64156854d81244fa747aa8b3f58750e8658cb4c",
+      "game": "20261210B",
+      "description": {
+        "en": "Single-player cursed mod: any round, magazine and attachment fits anything; guns fire as designed.",
+        "ru": "Одиночный «проклятый» мод: любой патрон, магазин и обвес подходит ко всему, оружие стреляет как задумано.",
+        "pl": "Jednoosobowy „przeklęty” mod: każdy nabój, magazynek i dodatek pasuje do wszystkiego; broń strzela tak, jak powinna.",
+        "de": "Einzelspieler-„Cursed“-Mod: Jede Patrone, jedes Magazin und jedes Anbauteil passt überall; Waffen feuern wie vorgesehen.",
+        "es": "Mod «maldito» de un jugador: cualquier bala, cargador y accesorio encaja en todo; las armas disparan como deben."
+      },
+      "tags": [
+        "gameplay",
+        "weapons"
+      ],
+      "changes": "",
+      "page": "https://github.com/ImmortalSouull/h3vr2-cursed",
+      "discord": "",
+      "nexus": "",
+      "image": "",
+      "official": true
+    },
+    {
+      "id": "prohands",
+      "name": "H3VR2: Hands of a Pro",
+      "author": "ImmortalSouull",
+      "version": "0.5.1",
+      "url": "https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases/download/v0.5.1/prohands.qmod",
+      "sha256": "0c3e718c676170443db6fe102001fdb2077ab5c503a4d5789d396ffc3861844b",
+      "game": "20261210B",
+      "description": {
+        "en": "Tactical hands: pro grips for every gun, reloads and actions, knives and tricks. Settings are on the mod's page.",
+        "ru": "Тактические руки: профессиональный хват для каждого оружия, перезарядка и работа затвором, ножи и трюки. Настройки — на странице мода.",
+        "pl": "Taktyczne dłonie: profesjonalny chwyt dla każdej broni, przeładowanie i obsługa zamka, noże i triki. Ustawienia na stronie moda.",
+        "de": "Taktische Hände: Profi-Griffe für jede Waffe, Nachladen und Durchladen, Messer und Tricks. Einstellungen auf der Seite des Mods.",
+        "es": "Manos tácticas: agarre profesional para cada arma, recarga y manejo del cerrojo, cuchillos y trucos. Ajustes en la página del mod."
+      },
+      "tags": [
+        "animations"
+      ],
+      "changes": "0.5.1: the support hand no longer clips into guns.",
+      "page": "https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro",
+      "discord": "",
+      "nexus": "",
+      "image": "",
+      "official": true
+    }
+  ]
+}

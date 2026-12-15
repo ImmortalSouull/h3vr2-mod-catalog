@@ -1,0 +1,44 @@
+name: Add a mod
+description: Suggest a mod for the H3VR2 Mod Manager catalog
+title: "[mod] "
+labels: ["new-mod"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Mod name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Download link of the .qmod (https, a fixed release file)
+      description: The catalog pins this exact file by SHA-256. A new version needs a new request (or a comment here).
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What the mod does (any language; English helps)
+    validations:
+      required: true
+  - type: input
+    id: links
+    attributes:
+      label: Author's page / Discord / Nexus
+  - type: input
+    id: tags
+    attributes:
+      label: Categories
+      description: multiplayer, weapons, gameplay, visual, animations, maps, library
+  - type: input
+    id: image
+    attributes:
+      label: Picture (https link, optional)
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Rights
+      options:
+        - label: I am the mod's author, or the author allows this listing.
+          required: true
