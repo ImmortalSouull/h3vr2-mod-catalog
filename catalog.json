@@ -31,9 +31,9 @@
       "id": "h3mp2",
       "name": "H3VR2: H3MP2",
       "author": "ImmortalSouull",
-      "version": "1.0.0",
-      "url": "https://github.com/ImmortalSouull/h3mp2/releases/download/v1.0.0/h3mp2.qmod",
-      "sha256": "d5306424f87dc1c2d59105cb94c2bebff9b0c6558208ac376ef77ad2b6f915b1",
+      "version": "1.0.1",
+      "url": "https://github.com/ImmortalSouull/h3mp2/releases/download/v1.0.1/h3mp2.qmod",
+      "sha256": "338b5c4aab67a0792679c93f8f607fad1ba487b7f0a60e290ddedd88dc3542be",
       "game": "20261210B",
       "description": {
         "en": "Multiplayer: players see each other, their guns, shots and items; shared raid.",
