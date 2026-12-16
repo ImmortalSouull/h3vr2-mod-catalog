@@ -28,6 +28,31 @@
       "official": true
     },
     {
+      "id": "h3mp2",
+      "name": "H3VR2: H3MP2",
+      "author": "ImmortalSouull",
+      "version": "1.0.0",
+      "url": "https://github.com/ImmortalSouull/h3mp2/releases/download/v1.0.0/h3mp2.qmod",
+      "sha256": "d5306424f87dc1c2d59105cb94c2bebff9b0c6558208ac376ef77ad2b6f915b1",
+      "game": "20261210B",
+      "description": {
+        "en": "Multiplayer: players see each other, their guns, shots and items; shared raid.",
+        "ru": "Мультиплеер: игроки видят друг друга, оружие, выстрелы и предметы; общий рейд.",
+        "pl": "Multiplayer: gracze widzą siebie nawzajem, broń, strzały i przedmioty; wspólny rajd.",
+        "de": "Multiplayer: Spieler sehen einander, ihre Waffen, Schüsse und Gegenstände; gemeinsamer Raid.",
+        "es": "Multijugador: los jugadores se ven entre sí, sus armas, disparos y objetos; incursión compartida."
+      },
+      "tags": [
+        "multiplayer"
+      ],
+      "changes": "",
+      "page": "https://github.com/ImmortalSouull/h3mp2",
+      "discord": "",
+      "nexus": "",
+      "image": "",
+      "official": true
+    },
+    {
       "id": "prohands",
       "name": "H3VR2: Hands of a Pro",
       "author": "ImmortalSouull",
