@@ -19,16 +19,20 @@ Use the **Report a mod** form (or *Report* on the mod's card in the manager). Ha
 { "version": 1, "mods": [ {
   "id": "mymod", "name": "My Mod", "author": "me", "version": "1.0.0",
   "url": "https://github.com/me/mymod/releases/download/v1.0.0/mymod.qmod",
-  "sha256": "<64 hex>", "game": "20261210B",
+  "sha256": "<64 hex>", "game": "20261215C",
   "description": { "en": "What it does", "ru": "Что делает" },
   "tags": ["weapons"], "changes": "1.0.0: first release",
   "page": "https://github.com/me/mymod", "discord": "", "nexus": "", "image": "", "official": false } ] }
 ```
 
+A build for **RETUBED** stands in the same entry (Mod Manager 1.3.0 and newer install it):
+`"retubed": { "version": "1.0.0", "url": "https://github.com/me/mymod/releases/download/v1.0.0/me-MyMod-1.0.0.zip", "sha256": "<64 hex>" }`
+
 ---
 # Каталог модов H3VR2
 Открытый список модов для страницы «Каталог» в H3VR2 Mod Manager. Каждая запись — один `.qmod` и его SHA-256:
 менеджер не поставит файл, изменённый после проверки. Чужие моды помечены как сторонние.
+Сборка для RETUBED указывается в той же записи полем `retubed` (её ставит Mod Manager 1.3.0 и новее).
 Добавить мод — форма **Add a mod** (или кнопка «Предложить мод» в менеджере), без GitHub — Discord `immortal_souul`.
 
 ## License
