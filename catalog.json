@@ -4,37 +4,42 @@
     {
       "id": "cursed",
       "name": "H3VR2: Cursed",
-      "author": "H3MP2",
-      "version": "1.5.0",
-      "url": "https://github.com/ImmortalSouull/h3vr2-cursed/releases/download/v1.5.0/cursed.qmod",
-      "sha256": "1efd8fb3385cb295381c6471c64156854d81244fa747aa8b3f58750e8658cb4c",
-      "game": "20261210B",
+      "author": "ImmortalSouull",
+      "version": "1.7.6",
+      "url": "https://github.com/ImmortalSouull/h3vr2-cursed/releases/download/v1.7.6/cursed.qmod",
+      "sha256": "951af27fe3ed45d0250102ae8992647dc646724780655d7198febe0a1fe659e8",
+      "game": "20261215C",
       "description": {
-        "en": "Single-player cursed mod: any round, magazine and attachment fits anything; guns fire as designed.",
-        "ru": "Одиночный «проклятый» мод: любой патрон, магазин и обвес подходит ко всему, оружие стреляет как задумано.",
-        "pl": "Jednoosobowy „przeklęty” mod: każdy nabój, magazynek i dodatek pasuje do wszystkiego; broń strzela tak, jak powinna.",
-        "de": "Einzelspieler-„Cursed“-Mod: Jede Patrone, jedes Magazin und jedes Anbauteil passt überall; Waffen feuern wie vorgesehen.",
-        "es": "Mod «maldito» de un jugador: cualquier bala, cargador y accesorio encaja en todo; las armas disparan como deben."
+        "en": "Cursed mod: any round, magazine and attachment fits anything; guns fire as designed. Settings are on the mod's page.",
+        "ru": "«Проклятый» мод: любой патрон, магазин и обвес подходит ко всему, оружие стреляет как задумано. Настройки — на странице мода.",
+        "pl": "„Przeklęty” mod: każdy nabój, magazynek i dodatek pasuje do wszystkiego; broń strzela tak, jak powinna. Ustawienia na stronie moda.",
+        "de": "„Cursed“-Mod: Jede Patrone, jedes Magazin und jedes Anbauteil passt überall; Waffen feuern wie vorgesehen. Einstellungen auf der Seite des Mods.",
+        "es": "Mod «maldito»: cualquier bala, cargador y accesorio encaja en todo; las armas disparan como deben. Ajustes en la página del mod."
       },
       "tags": [
         "gameplay",
         "weapons"
       ],
-      "changes": "",
+      "changes": "1.7.6 (24 December 2026)\nNew: plays in RETUBED too. Rounds of any caliber gather in one hand. Handfuls of up to 50 rounds. Fast loading by hand.\nChanged: the recoil settings change the whole kick of a self-loading gun.\nFixed: foreign magazines go in to the end and stay (AK and others); with \"Suppressor on suppressor\" on, nothing screwed on comes off when you shoot, and a chain comes on and off in one piece; with \"Attachments on top of each other\" on, a second sight can be put onto a taken place by hand; chains and foreign items come back whole from a save.\nThe full list is on the mod's page: \"Changelog of every version\".",
       "page": "https://github.com/ImmortalSouull/h3vr2-cursed",
       "discord": "",
       "nexus": "",
       "image": "",
-      "official": true
+      "official": true,
+      "retubed": {
+        "version": "1.7.6",
+        "url": "https://github.com/ImmortalSouull/h3vr2-cursed/releases/download/v1.7.6/ImmortalSouull-Cursed-1.7.6.zip",
+        "sha256": "6ec8304d9a66aed85c8d69527e5822da41217d9d3245ad733daaf21623aa1ac4"
+      }
     },
     {
       "id": "h3mp2",
       "name": "H3VR2: H3MP2",
       "author": "ImmortalSouull",
-      "version": "1.0.1",
-      "url": "https://github.com/ImmortalSouull/h3mp2/releases/download/v1.0.1/h3mp2.qmod",
-      "sha256": "338b5c4aab67a0792679c93f8f607fad1ba487b7f0a60e290ddedd88dc3542be",
-      "game": "20261210B",
+      "version": "1.2.0",
+      "url": "https://github.com/ImmortalSouull/h3mp2/releases/download/v1.2.0/h3mp2.qmod",
+      "sha256": "dd0f61114cd8ab7c644a134a6c31f0319735192c25488c2147f8ab7e63013ad0",
+      "game": "20261215C",
       "description": {
         "en": "Multiplayer: players see each other, their guns, shots and items; shared raid.",
         "ru": "Мультиплеер: игроки видят друг друга, оружие, выстрелы и предметы; общий рейд.",
@@ -45,12 +50,17 @@
       "tags": [
         "multiplayer"
       ],
-      "changes": "",
+      "changes": "1.2.0 (24 December 2026)\nNew: plays in RETUBED too, on the same server as Venture players. A new menu on your wrist. Take things out of another player's hands, or help with their gun's magazine and bolt. Knives stay in. The host's rules are visible.\nSmoother: no hitch every second in raids, other players move more evenly, honest ping.\nFixed: all guards, loot, cases and lasers of a raid are the same for everyone; the same raid can be played once more; players see each other again after a raid; hands, shirts and chest rigs; nickname and menu colours.\nUpdate together with your friends.\nThe full list is on the mod's page: \"Changelog of every version\".",
       "page": "https://github.com/ImmortalSouull/h3mp2",
       "discord": "",
       "nexus": "",
       "image": "",
-      "official": true
+      "official": true,
+      "retubed": {
+        "version": "1.2.0",
+        "url": "https://github.com/ImmortalSouull/h3mp2/releases/download/v1.2.0/ImmortalSouull-H3MP2-1.2.0.zip",
+        "sha256": "6b689f3e61bc56a68d6f6f2e8929166b3a1c79779ea8a8ee61bfc6e67947177b"
+      }
     },
     {
       "id": "prohands",
